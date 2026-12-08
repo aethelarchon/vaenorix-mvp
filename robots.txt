@@ -1,0 +1,7 @@
+# Vaenorix — সার্চ ইঞ্জিনকে বলা কী দেখবে আর কী দেখবে না
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# কাস্টম ডোমেইন কিনলে নিচের ঠিকানা বদলে দিন
+Sitemap: https://vaenorix-mvp.vercel.app/sitemap.xml
